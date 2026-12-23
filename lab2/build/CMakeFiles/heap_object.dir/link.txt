@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -s -Wl,--dependency-file=CMakeFiles/heap_object.dir/link.d CMakeFiles/heap_object.dir/src/10_heap_object.cpp.o CMakeFiles/heap_object.dir/src/HeapObject.cpp.o -o heap_object

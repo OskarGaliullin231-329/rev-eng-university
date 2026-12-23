@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -s -Wl,--dependency-file=CMakeFiles/stack_object.dir/link.d CMakeFiles/stack_object.dir/src/8_stack_object.cpp.o CMakeFiles/stack_object.dir/src/StackObject.cpp.o -o stack_object

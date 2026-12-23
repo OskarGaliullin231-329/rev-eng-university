@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -s -Wl,--dependency-file=CMakeFiles/method_builtin.dir/link.d CMakeFiles/method_builtin.dir/src/4_method_builtin.cpp.o CMakeFiles/method_builtin.dir/src/Calculator.cpp.o -o method_builtin

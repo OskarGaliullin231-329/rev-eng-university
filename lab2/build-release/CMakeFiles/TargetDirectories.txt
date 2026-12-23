@@ -1,0 +1,15 @@
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/cycle.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/condition.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/switch.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/method_builtin.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/method_class.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/stack_array.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/heap_array.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/stack_object.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/global_object.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/heap_object.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/arithmetic.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/sizeof.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/exceptions.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/edit_cache.dir
+/home/oscar/Programming/university/rev-eng-university/lab2/build-release/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -s -Wl,--dependency-file=CMakeFiles/exceptions.dir/link.d CMakeFiles/exceptions.dir/src/13_exceptions.cpp.o -o exceptions
